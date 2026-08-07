@@ -1,0 +1,50 @@
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <radialGradient id="bgGrad_penang-char-kuay-teow" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#1e293b"/>
+        <stop offset="100%" stop-color="#0f172a"/>
+      </radialGradient>
+      <radialGradient id="dishGlow_penang-char-kuay-teow" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#78350f" stop-opacity="0.35"/>
+        <stop offset="100%" stop-color="#78350f" stop-opacity="0"/>
+      </radialGradient>
+      <linearGradient id="plateGrad_penang-char-kuay-teow" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#334155"/>
+        <stop offset="100%" stop-color="#1e293b"/>
+      </linearGradient>
+      <filter id="shadow_penang-char-kuay-teow" x="-20%" y="-20%" width="140%" height="140%">
+        <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#000000" flood-opacity="0.4"/>
+      </filter>
+    </defs>
+
+    <!-- Background -->
+    <rect width="400" height="300" fill="url(#bgGrad_penang-char-kuay-teow)"/>
+    <circle cx="200" cy="150" r="140" fill="url(#dishGlow_penang-char-kuay-teow)"/>
+
+    <!-- Plate / Bowl Base -->
+    <ellipse cx="200" cy="160" rx="130" ry="85" fill="url(#plateGrad_penang-char-kuay-teow)" stroke="#475569" stroke-width="2" filter="url(#shadow_penang-char-kuay-teow)"/>
+    <ellipse cx="200" cy="160" rx="110" ry="70" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+
+    <!-- Food Graphic Elements -->
+    
+      <!-- Noodle strands & Soup Broth -->
+      <ellipse cx="200" cy="160" rx="90" ry="55" fill="#78350f" opacity="0.8" />
+      <path d="M140 160 Q170 140 200 160 T260 160" stroke="#ef4444" stroke-width="4" fill="none" />
+      <path d="M150 170 Q180 150 210 170 T250 170" stroke="#fef08a" stroke-width="3" fill="none" />
+      <path d="M145 150 Q175 130 205 150 T245 150" stroke="#ef4444" stroke-width="3" fill="none" />
+      <!-- Garnishes -->
+      <circle cx="170" cy="150" r="6" fill="#10b981" />
+      <circle cx="220" cy="165" r="5" fill="#ef4444" />
+      <circle cx="190" cy="170" r="7" fill="#facc15" />
+    
+
+    <!-- Steam Lines -->
+    <path d="M180 110 Q175 95 185 80" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.5" />
+    <path d="M200 105 Q205 90 195 75" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.6" />
+    <path d="M220 110 Q215 95 225 80" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.5" />
+
+    <!-- Dish Title Badge Overlay -->
+    <rect x="20" y="240" width="360" height="46" rx="8" fill="#0f172a" opacity="0.9" stroke="#334155" stroke-width="1.5" />
+    <text x="200" y="260" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="14" font-weight="bold">Penang Char Kuay Teow</text>
+    <text x="200" y="276" text-anchor="middle" fill="#94a3b8" font-family="sans-serif" font-size="10">Smoky wok-hei flat rice noodles</text>
+  </svg>
