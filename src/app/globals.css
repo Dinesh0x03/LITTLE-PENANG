@@ -42,11 +42,16 @@
   box-sizing: border-box;
   margin: 0;
   padding: 0;
+  max-width: 100vw;
 }
 
 html {
   scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
+  overflow-x: hidden !important;
+  width: 100% !important;
+  max-width: 100vw !important;
+  touch-action: pan-y;
 }
 
 body {
@@ -55,7 +60,13 @@ body {
   line-height: 1.6;
   color: var(--color-text-dark);
   background-color: var(--color-cream-bg);
-  overflow-x: hidden;
+  overflow-x: hidden !important;
+  width: 100% !important;
+  max-width: 100vw !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  position: relative !important;
+  touch-action: pan-y;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -95,6 +106,12 @@ img {
   max-width: var(--max-width);
   margin: 0 auto;
   padding: 0 24px;
+  box-sizing: border-box;
+}
+
+section, header, footer, main {
+  max-width: 100vw;
+  overflow-x: hidden;
 }
 
 .section-padding {

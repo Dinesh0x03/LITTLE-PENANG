@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Playfair_Display, Alex_Brush, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 
@@ -21,6 +21,15 @@ const plusJakarta = Plus_Jakarta_Sans({
   variable: "--font-sans",
 });
 
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  maximumScale: 1,
+  minimumScale: 1,
+  userScalable: false,
+  viewportFit: "cover",
+};
+
 export const metadata: Metadata = {
   title: "Little Penang | Authentic Malaysian Food in Sheffield",
   description: "Authentic Malaysian-Chinese hawker food inspired by the vibrant street food of Penang Island. Visit us at Blend Family Food Hall, Sheffield City Centre.",
@@ -42,8 +51,16 @@ export default function RootLayout({
       lang="en" 
       suppressHydrationWarning 
       className={`${playfair.variable} ${alexBrush.variable} ${plusJakarta.variable}`}
+      style={{ overflowX: 'hidden', width: '100%', maxWidth: '100vw' }}
     >
-      <body suppressHydrationWarning>{children}</body>
+      <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+      </head>
+      <body suppressHydrationWarning style={{ overflowX: 'hidden', width: '100%', maxWidth: '100vw', margin: 0, padding: 0, position: 'relative' }}>
+        <div style={{ width: '100%', maxWidth: '100vw', overflowX: 'hidden', position: 'relative' }}>
+          {children}
+        </div>
+      </body>
     </html>
   );
 }
